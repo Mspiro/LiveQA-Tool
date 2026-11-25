@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>live-qa</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <strong>live-qa</strong>
+      <span class="proj" id="proj"></span>
+      <select id="projsel" class="projsel" title="Several projects list this site — choose which one to check against" hidden></select>
+      <span class="sum" id="sum"></span>
+      <button class="icon" id="popout" title="Open in a separate window you can move anywhere" hidden>⧉</button>
+    </header>
+    <div id="projwarn" class="projwarn"></div>
+    <div id="banner"></div>
+    <div class="toolbar" id="toolbar" hidden>
+      <button id="scan" class="primary" title="Scan this page">Scan</button>
+      <button id="pick" title="Click a component on the page to inspect it">Pick</button>
+      <label class="toggle" title="Re-scan when the page content changes (resizes always re-scan)"><input type="checkbox" id="auto" /> Auto</label>
+      <button id="sweep" title="Check every component at 375 / 768 / 1024 / 1440px">Sweep</button>
+      <button id="clear" title="Remove highlights from the page (Esc on the page does the same)">Clear</button>
+      <button id="export" title="Save this scan" disabled>Export</button>
+    </div>
+    <div class="status" id="status"></div>
+    <main id="content"><p class="empty">Loading…</p></main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "live-qa",
+  "description": "Live design QA: generate component specs from Figma + code, then check rendered components on any site with the live-qa Chrome extension.",
+  "version": "0.4.0",
+  "author": {
+    "name": "Meeninath Dhobale"
+  },
+  "license": "MIT",
+  "keywords": [
+    "figma",
+    "design-qa",
+    "chrome-extension",
+    "sdc",
+    "design-system"
+  ]
+}

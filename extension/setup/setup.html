@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>live-qa setup</title>
+    <link rel="stylesheet" href="../lib/ui.css" />
+    <style>
+      code.warn { color: #b45309; }
+      .overlaps { margin: 8px 0 12px; padding: 8px 12px; border: 1px solid #d97706; border-radius: 6px; background: rgba(217, 119, 6, 0.08); }
+      .overlaps ul { margin: 0; padding-left: 18px; }
+      .overlaps li { margin: 3px 0; }
+    </style>
+  </head>
+  <body class="setup">
+    <main>
+      <h1>live-qa setup</h1>
+      <p>live-qa reads component specs from your <code>~/.live-qa</code> folder (created by <code>/live-qa:init</code> in Claude). Connect it once.</p>
+      <p class="muted">In the Linux file dialog, press <strong>Ctrl+L</strong> and type <code>~/.live-qa</code>, or press <strong>Ctrl+H</strong> to show hidden folders.</p>
+      <div class="stack-row">
+        <button id="connect" class="primary">Connect folder</button>
+        <button id="grant" hidden>Allow access</button>
+      </div>
+      <div id="status"></div>
+    </main>
+    <script type="module" src="setup.js"></script>
+  </body>
+</html>

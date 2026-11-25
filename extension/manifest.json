@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "live-qa",
+  "version": "0.10.0",
+  "description": "Check rendered components against live-qa specs (Figma answer keys): spacing, typography, colours, sizes \u2014 plus accessibility.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "scripting",
+    "tabs",
+    "storage",
+    "unlimitedStorage",
+    "debugger"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "live-qa",
+    "default_popup": "popup/popup.html"
+  },
+  "options_page": "setup/setup.html"
+}
